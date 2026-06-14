@@ -1,4 +1,4 @@
-package org.ltim.simple_factory_pattern;
+package org.ltim.factory.simple_factory_pattern;
 
 public class Bike implements Vehicle {
     @Override

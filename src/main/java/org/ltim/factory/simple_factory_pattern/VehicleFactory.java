@@ -1,4 +1,4 @@
-package org.ltim.simple_factory_pattern;
+package org.ltim.factory.simple_factory_pattern;
 
 public class VehicleFactory {
     public static Vehicle createVehicle(String type) {

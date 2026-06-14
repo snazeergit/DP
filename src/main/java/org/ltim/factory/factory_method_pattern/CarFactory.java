@@ -1,4 +1,4 @@
-package org.ltim.factory_method_pattern;
+package org.ltim.factory.factory_method_pattern;
 
 public class CarFactory  implements VehicleFactory {
     @Override
