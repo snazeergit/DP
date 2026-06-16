@@ -1,4 +1,4 @@
-package org.ltim.factory.without_factory_pattern;
+package org.ltim.factory;
 
 public class WithOutFactory {
     public static void main(String[] args) {
